@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo -n chown -R jc-laptop:jc-laptop /home/jc-laptop/www/learnings/PilaPH/backend)",
+      "Bash(php -v)",
+      "Bash(./vendor/bin/pint app/Http/Controllers/API/V1/AuthenticationController.php app/Http/Requests/UpdateProfileRequest.php app/Data/ProfileData.php app/Services/Contracts/AuthenticationServiceInterface.php app/Services/AuthenticationService.php app/Repositories/ProfileRepository.php routes/api.php tests/Feature/AuthenticationControllerTest.php)"
+    ]
+  }
+}
